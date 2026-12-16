@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Duko Ecommerce | Cadastre-se</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f2f4f7; margin: 0; padding: 32px 16px; color: #1d2433; }
+    main { max-width: 520px; margin: 0 auto; background: #fff; border-radius: 12px; padding: 32px; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+    h1 { margin-top: 0; }
+    label { display: block; margin-top: 16px; font-weight: bold; }
+    input[type=text], input[type=email], input[type=tel] { width: 100%; padding: 10px; margin-top: 6px; border: 1px solid #c5cbd6; border-radius: 8px; box-sizing: border-box; }
+    fieldset { border: 1px solid #c5cbd6; border-radius: 8px; margin-top: 16px; padding: 12px 16px; }
+    legend { font-weight: bold; padding: 0 6px; }
+    fieldset label { display: inline-block; font-weight: normal; margin: 6px 16px 0 0; }
+    button { margin-top: 24px; width: 100%; padding: 12px; border: 0; border-radius: 8px; background: #4b2bd6; color: #fff; font-size: 16px; cursor: pointer; }
+    small { color: #5b6475; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Duko Ecommerce</h1>
+    <p>Cadastre-se e receba ofertas de games da sua plataforma favorita.</p>
+
+    <form action="https://webto.salesforce.com/servlet/servlet.WebToLead?encoding=UTF-8&orgId=00Dg700000TzoGw" method="POST">
+      <!-- Campos ocultos: org, página de retorno e origem do lead -->
+      <input type="hidden" name="oid" value="00Dg700000TzoGw">
+      <input type="hidden" name="retURL" value="https://gabriel-suguiyama-duko.github.io/duko-ecommerce-site/obrigado.html">
+      <input type="hidden" name="lead_source" value="Site">
+
+      <label for="first_name">Nome</label>
+      <input id="first_name" name="first_name" type="text" maxlength="40">
+
+      <label for="last_name">Sobrenome *</label>
+      <input id="last_name" name="last_name" type="text" maxlength="80" required>
+
+      <label for="email">E-mail *</label>
+      <input id="email" name="email" type="email" maxlength="80" required>
+
+      <label for="mobile">Celular</label>
+      <input id="mobile" name="mobile" type="tel" maxlength="40" placeholder="+5511987654321"
+             pattern="\+55[1-9]{2}(9[0-9]{8}|[2-5][0-9]{7})"
+             title="Use DDI + DDD + número, sem espaços. Ex.: +5511987654321">
+      <small>Formato: +55, DDD e número, sem espaços.</small>
+
+      <fieldset>
+        <legend>Plataformas de interesse</legend>
+        <label><input type="checkbox" name="00Ng700001iRm3V" value="PlayStation"> PlayStation</label>
+        <label><input type="checkbox" name="00Ng700001iRm3V" value="Xbox"> Xbox</label>
+        <label><input type="checkbox" name="00Ng700001iRm3V" value="Nintendo"> Nintendo</label>
+        <label><input type="checkbox" name="00Ng700001iRm3V" value="PC"> PC</label>
+        <label><input type="checkbox" name="00Ng700001iRm3V" value="Mobile"> Mobile</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Gênero de jogo favorito</legend>
+        <label><input type="checkbox" name="00Ng700001iS0o1" value="Ação"> Ação</label>
+        <label><input type="checkbox" name="00Ng700001iS0o1" value="Aventura"> Aventura</label>
+        <label><input type="checkbox" name="00Ng700001iS0o1" value="RPG"> RPG</label>
+        <label><input type="checkbox" name="00Ng700001iS0o1" value="Esportes"> Esportes</label>
+        <label><input type="checkbox" name="00Ng700001iS0o1" value="Corrida"> Corrida</label>
+        <label><input type="checkbox" name="00Ng700001iS0o1" value="Tiro"> Tiro</label>
+        <label><input type="checkbox" name="00Ng700001iS0o1" value="Luta"> Luta</label>
+        <label><input type="checkbox" name="00Ng700001iS0o1" value="Estratégia"> Estratégia</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Aceita receber comunicações de marketing da Duko? *</legend>
+        <label><input type="radio" name="00Ng700001iRg69" value="Sim" required> Sim</label>
+        <label><input type="radio" name="00Ng700001iRg69" value="Não"> Não</label>
+      </fieldset>
+
+      <button type="submit">Quero me cadastrar</button>
+    </form>
+  </main>
+</body>
+</html>
